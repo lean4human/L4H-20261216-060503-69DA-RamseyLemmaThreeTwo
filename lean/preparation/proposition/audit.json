@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "h 为一时单点满足每个非负尺度。",
+      "clause": "full-claim",
+      "conclusion": "所选 h 点同时满足支撑和全部交数要求。",
+      "definitions": "对每个非负整数，闭球半径取该整数除以尺度。",
+      "dependencies": "有限集的交和基数控制选点数，距离由权重决定。",
+      "hypotheses": "每点权重至多 尺度的倒数，支撑用正权重定义。",
+      "nonvacuity": "十二点均匀权重允许 h 为一。",
+      "quantifiers": "任取正整数 h 与满足上限的权重，选一个有限集合。",
+      "scope_and_credit": "Ai、Shi、Yuster 的单组选择引理。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ce16044864b3611b5e0d07cfcf50c607ddbd4cb634545929a191ce3e7ea8e8f7",
+  "repository": "lean4human/L4H-20261216-060503-69DA-RamseyLemmaThreeTwo",
+  "reviewer_operation": "site-review-Ua6nDvugapaaiD8sb3-wRKffKR99_LnXhumFj3YJdDU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 6 至 7 页引理 3.2 用极大分散子集和球质量界保证所需大小。 限制全部中心、全部尺度且要在支撑内选点，是球估计之外的选择结论。",
+  "source_digest": "ae35ad2dec29ef4d3d1d30def469a3c4927e0f6bc60b21f60e3ad3ff142ff17b",
+  "target_id": "proposition"
+}

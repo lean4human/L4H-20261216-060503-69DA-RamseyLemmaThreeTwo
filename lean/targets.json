@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "256d9be6bf174a4792591b9db93e89ea884da0b3764e3178e7219adbd8c5a6eb",
-      "source": {
-        "revision": "270584da08d03847199a2dacd19c95e41c35ef34",
-        "path": "README.md",
-        "sha256": "ae35ad2dec29ef4d3d1d30def469a3c4927e0f6bc60b21f60e3ad3ff142ff17b",
-        "authors": [
-          "Jiangdong Ai",
-          "Yongtang Shi",
-          "Raphael Yuster"
-        ],
-        "locator": "Section 3, Lemma 3.2",
-        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "If a tournament weighting has maximum weight at most $1/(12h)$ for a positive integer $h$, its support contains $h$ vertices forming a scattered set at scale $12h$ as in Definition 3.1.",
@@ -37,7 +23,45 @@
           "title": "在锦标赛的权重上限条件下选取分散顶点",
           "value": "该集合限制固定顶点附近的候选顶点数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The finite indexing retains zero-size families when the source permits them. Explicit positivity and size hypotheses apply where required by the source.",
+        "correspondence": {
+          "conclusion": "If a tournament weighting has maximum weight at most $1/(12h)$ for a positive integer $h$, its support contains $h$ vertices forming a scattered set at scale $12h$ as in Definition 3.1.",
+          "correspondence": "The closed declaration at the cited Lean fragment binds each finite domain and then states the displayed conclusion. Finite sums give the weights of sets, and neighborhood predicates are computed from the tournament relation.",
+          "definitions": "Finite sums give the weights of sets, and neighborhood predicates are computed from the tournament relation.",
+          "hypotheses": "Vertex sets are finite, and weights and capacities are real-valued. The ordered tournament, capacity, and candidate conditions are those stated at the cited locator.",
+          "reviewer": "site-review-Ua6nDvugapaaiD8sb3-wRKffKR99_LnXhumFj3YJdDU",
+          "scope": "The fixed preprint gives the argument in Section 3, proof of Lemma 3.2.",
+          "source_statement": "If a tournament weighting has maximum weight at most $1/(12h)$ for a positive integer $h$, its support contains $h$ vertices forming a scattered set at scale $12h$ as in Definition 3.1."
+        },
+        "dependencies": "Lean finite index types and the pinned Mathlib components named in the file.",
+        "domains": "Vertex sets are finite, and weights and capacities are real-valued. The ordered tournament, capacity, and candidate conditions are those stated at the cited locator.",
+        "evidence": {
+          "audit_sha256": "570c9920505f3a05a410ceaf9fd74d52f977c682fd5665e60f4fd0678a9a212e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ce16044864b3611b5e0d07cfcf50c607ddbd4cb634545929a191ce3e7ea8e8f7"
+        },
+        "nonvacuity": "The declaration ranges over the specified finite objects and any compatible data satisfying the numerical hypotheses.",
+        "preparer": "site-publication-270584da08d03847199a2dacd19c95e41c35ef34",
+        "reviewer": "site-review-Ua6nDvugapaaiD8sb3-wRKffKR99_LnXhumFj3YJdDU",
+        "source_sha256": "ae35ad2dec29ef4d3d1d30def469a3c4927e0f6bc60b21f60e3ad3ff142ff17b",
+        "target_digest": "256d9be6bf174a4792591b9db93e89ea884da0b3764e3178e7219adbd8c5a6eb"
+      },
+      "source": {
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 3, Lemma 3.2",
+        "path": "README.md",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition.",
+        "revision": "270584da08d03847199a2dacd19c95e41c35ef34",
+        "sha256": "ae35ad2dec29ef4d3d1d30def469a3c4927e0f6bc60b21f60e3ad3ff142ff17b"
+      },
+      "state": "ready",
+      "target_digest": "256d9be6bf174a4792591b9db93e89ea884da0b3764e3178e7219adbd8c5a6eb"
     }
   }
 }
