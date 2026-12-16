@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-060503-69DA-RamseyLemmaThreeTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "256d9be6bf174a4792591b9db93e89ea884da0b3764e3178e7219adbd8c5a6eb",
+      "source": {
+        "revision": "270584da08d03847199a2dacd19c95e41c35ef34",
+        "path": "README.md",
+        "sha256": "ae35ad2dec29ef4d3d1d30def469a3c4927e0f6bc60b21f60e3ad3ff142ff17b",
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 3, Lemma 3.2",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "If a tournament weighting has maximum weight at most $1/(12h)$ for a positive integer $h$, its support contains $h$ vertices forming a scattered set at scale $12h$ as in Definition 3.1.",
+          "title": "Finding scattered vertices under a tournament weight cap",
+          "value": "The set limits how many candidate vertices can lie near a fixed vertex."
+        },
+        "zh": {
+          "statement": "设正整数 $h$ 给定且锦标赛权重的最大值不超过 $1/(12h)$。其支撑中存在由 $h$ 个顶点组成的分散集，尺度为定义 3.1 中的 $12h$。",
+          "title": "在锦标赛的权重上限条件下选取分散顶点",
+          "value": "该集合限制固定顶点附近的候选顶点数。"
+        }
+      }
+    }
+  }
 }
